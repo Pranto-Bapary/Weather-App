@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="weather-wrapper">
+        <div class="search-bar">
+            <form action="/" method="post">
+                <input type="text" name="cityName" placeholder="Enter Location" autocomplete="off">
+                <button type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+        <div class="weather-icon">
+            <!-- <i class="fas fa-sun"></i> -->
+            <img src="<%= icon %> " alt="icon">
+            <span class="weather_condition"><%= weatherCon %> </span>
+        </div>
+        <div class="weather-info">
+            <h1 class="temp"> <%= temperature %>°C </h1>
+            <p class="tempmin_max">Min <%= minTemp %>°C | Max <%= maxTemp %>°C </p>
+
+            <h2 class="location">
+                <i class="fas fa-street-view"></i>
+                <%= city %> , <%= country %>
+            </h2>
+            <p class="date">Thu | Sept 4 | 9:35PM</p>
+        </div>
+        <div class="animation">
+            <div class="wave one"></div>
+            <div class="wave two"></div>
+            <div class="wave three"></div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

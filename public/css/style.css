@@ -1,0 +1,206 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding:0 10px;
+  background-size: cover;
+  background-position: 0 0;
+  background: linear-gradient(#c4cee0, #ffeedb);
+  font-family: "Montserrat", sans-serif;
+}
+
+.weather-wrapper {
+  height: 83vh;
+  width: 310px;
+  background: #a5bbdd;
+  border-radius: 20px;
+  padding: 30px;
+  overflow: hidden;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0.3rem 3rem rgba(0, 0, 0, 0.1);
+}
+
+.search-bar input {
+  height: 10px;
+  width: 60%;
+  border: none;
+  outline: none;
+  padding: 10px 12px;
+  border-radius: 15px;
+  opacity: 0.4;
+}
+
+.search-bar button {
+  background: none;
+  outline: none;
+  border: none;
+  height: 10px;
+  width: 10px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.search-bar button i {
+  font-size: 1rem;
+  color: #fff;
+  opacity: 0.4;
+  margin-left: 7px;
+  transition: 0.3s ease;
+}
+
+.search-bar button:hover i {
+  opacity: 0.3;
+}
+
+.wave {
+  height: 50rem;
+  width: 50rem;
+  border-radius: 43%;
+  background: #fff;
+  position: absolute;
+  top: 54%;
+  left: -35%;
+  transform-origin: 50% 48%;
+  animation: rotate 3s linear infinite;
+  opacity: 0.3;
+}
+
+.wave.two {
+  opacity: 0.2;
+  z-index: 2 !important;
+  animation: rotate 5s linear infinite;
+}
+
+.wave.three {
+  opacity: 0.1;
+  z-index: 3 !important;
+  animation: rotate 7s linear infinite;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.weather-icon {
+  position: absolute;
+  text-align: center;
+  top: 30%;
+  left: 50%;
+  margin: auto;
+  transform: translate(-50%, -50%);
+}
+
+.weather-icon img {
+  height: 140px;
+  width: 140px;
+  animation: scale 5s linear infinite;
+}
+
+.weather-icon span {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  color: #faf1e6;
+  opacity: 0.5;
+}
+
+@keyframes scale {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.25);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.weather-info {
+  position: absolute;
+  bottom: 7%;
+  left: 50%;
+  text-align: center;
+  transform: translate(-50%, 0%);
+  z-index: 5;
+  width: 100vw;
+}
+
+.location {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #111;
+  opacity: 0.8;
+}
+
+.temp {
+  font-size: 2.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111;
+  opacity: 0.8;
+}
+
+.location i {
+  animation: move 2s linear infinite alternate;
+  transition: 0.5s ease;
+  margin-right: 5px;
+}
+
+@keyframes move {
+  from {
+    transform: translateX(-0.3rem);
+  }
+
+  to {
+    transform: translateX(0.3rem);
+  }
+}
+
+.date {
+  margin-bottom: 30px;
+}
+
+.date,
+.tempmin_max {
+  color: #2f5d62;
+  font-weight: 300;
+}
+
+@media (max-width: 767px) {
+  .weather-wrapper {
+    width: 300px;
+  }
+}
+
+@media (max-width: 400px) {
+  .weather-wrapper {
+    height: 85vh;
+    width: 100vw;
+  }
+}
+
+@media (max-width: 320px) {
+  .weather-info {
+    bottom: 2%;
+  }
+}
